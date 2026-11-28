@@ -3,7 +3,7 @@ const historyDisplay = document.getElementById("historyDisplay");
 const displayDate = document.getElementById("displayDate");
 const displayResults = document.getElementById("results");
 const infoText = document.getElementById("infoText");
-const wwt = 20;
+const wwt = 22.5;
 let overtime = Number(localStorage.getItem("overtime")) || 0;
 let hoursInt = 0;
 let minutesInt = 0;
@@ -15,7 +15,7 @@ let history = localStorage.getItem("history") || "";
 let over20 = false;
 historyDisplay.innerHTML = history;
 
-if (timeInMinutes > 1200) {
+if (timeInMinutes > 1350) {
   over20 = true;
   calculateTime();
   displayResult();
@@ -52,7 +52,7 @@ function add() {
   calculateTime();
 
   // overtime?
-  if (timeInMinutes > 1200) {
+  if (timeInMinutes > 1350) {
     over20 = true;
     calculateTime();
     displayResult();
